@@ -365,6 +365,8 @@
     document.title = lang === 'ar'
       ? (document.body.getAttribute('data-title-ar') || document.title)
       : (document.body.getAttribute('data-title-en') || document.title);
+    var appLink = $('#appLink');
+    if (appLink) appLink.textContent = lang === 'ar' ? 'تطبيق أندرويد' : 'Android app';
     var back = $('#backTo');
     if (back && city) back.textContent = t('back') + ' ' + (lang === 'ar' ? city.ar : city.en);
     var geoLabel = $('#geoLabel');
