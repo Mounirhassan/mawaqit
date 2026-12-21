@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>مواقيت الصلاة في الجيزة اليوم | Giza Prayer Times</title>
+<meta name="description" content="مواقيت الصلاة اليوم في الجيزة، مصر: الفجر، الشروق، الظهر، العصر، المغرب والعشاء، مع العد التنازلي للصلاة القادمة والتاريخ الهجري. Prayer times in Giza, Egypt.">
+<link rel="canonical" href="https://mounirhassan.github.io/mawaqit/giza/">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta name="theme-color" content="#0b5d4a">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="مواقيت الصلاة">
+<meta property="og:locale" content="ar_EG">
+<meta property="og:locale:alternate" content="en_US">
+<meta property="og:title" content="مواقيت الصلاة في الجيزة اليوم | Giza Prayer Times">
+<meta property="og:description" content="مواقيت الصلاة اليوم في الجيزة، مصر: الفجر، الشروق، الظهر، العصر، المغرب والعشاء، مع العد التنازلي للصلاة القادمة والتاريخ الهجري. Prayer times in Giza, Egypt.">
+<meta property="og:url" content="https://mounirhassan.github.io/mawaqit/giza/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='5' fill='%230b5d4a'/%3E%3Cpath fill-rule='evenodd' fill='%23fff' d='M12 4a8 8 0 1 1 0 16 8 8 0 0 1 0-16zm3.4 3.2a6 6 0 1 0 0 9.6 6.8 6.8 0 0 1 0-9.6z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="/mawaqit/style.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://mounirhassan.github.io/mawaqit/#website","url":"https://mounirhassan.github.io/mawaqit/","name":"مواقيت الصلاة","alternateName":"Mawaqit - Prayer Times","inLanguage":["ar","en"],"description":"مواقيت الصلاة اليوم في مصر والدول العربية ومدن العالم، عربي وإنجليزي."},{"@type":"WebPage","@id":"https://mounirhassan.github.io/mawaqit/giza/#webpage","url":"https://mounirhassan.github.io/mawaqit/giza/","name":"مواقيت الصلاة في الجيزة اليوم","description":"مواقيت الصلاة اليوم في الجيزة، مصر مع العد التنازلي للصلاة القادمة والتاريخ الهجري.","isPartOf":{"@id":"https://mounirhassan.github.io/mawaqit/#website"},"inLanguage":"ar","about":{"@type":"Place","name":"الجيزة","alternateName":"Giza","address":{"@type":"PostalAddress","addressLocality":"الجيزة","addressCountry":"Egypt"}}},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"الرئيسية","item":"https://mounirhassan.github.io/mawaqit/"},{"@type":"ListItem","position":2,"name":"مواقيت الصلاة في الجيزة","item":"https://mounirhassan.github.io/mawaqit/giza/"}]}]}</script>
+</head>
+<body data-city="giza" data-title-ar="مواقيت الصلاة في الجيزة اليوم | Giza Prayer Times" data-title-en="Giza Prayer Times Today | Mawaqit">
+<div class="wrap">
+<header class="site">
+  <a class="brand" href="/mawaqit/"><span class="mark" aria-hidden="true"></span><span data-i18n="brand">مواقيت الصلاة</span></a>
+  <button id="langBtn" class="ghost" type="button" aria-label="تغيير اللغة / Change language">English</button>
+</header>
+<main>
+  <h1 id="pageTitle">مواقيت الصلاة في الجيزة</h1>
+  <p class="sub"><span id="dateLine"></span> · <span id="cityCountry">مصر</span></p>
+  <section class="next" aria-labelledby="nextLabel">
+    <div class="label" id="nextLabel" data-i18n="next">الصلاة القادمة</div>
+    <div class="name" id="nextName">—</div>
+    <div class="clock" id="nextTime">—</div>
+    <div class="countdown" id="countdown" aria-live="off">--:--:--</div>
+    <div class="bar"><span id="bar"></span></div>
+  </section>
+  <div id="loading" class="loading">جارٍ تحميل المواقيت…</div>
+  <section class="grid" id="times" aria-label="أوقات الصلوات"></section>
+  <section class="controls">
+    <button id="geoBtn" class="primary" type="button">استخدم موقعي</button>
+    <span id="cityLabel" class="hint">اختر مدينتك</span>
+    <select id="citySelect" aria-label="اختر مدينتك"></select>
+  </section>
+  <p class="hint" id="geoStatus"></p>
+  <p class="hint" id="backRow" style="display:none"><a href="#" id="backBtn"><span id="backTo">العودة</span></a></p>
+  <section id="upcoming"></section>
+  <section class="intro"><p>الجيزة غرب النيل ملاصقة للقاهرة، وفيها أهرامات الجيزة وأبو الهول.</p><p lang="en" dir="ltr">Giza lies west of the Nile next to Cairo and is home to the Giza pyramids and the Sphinx.</p></section>
+  <p class="note"><strong>ملاحظة:</strong> <span data-i18n="honest">المواقيت محسوبة فلكيًا وقد تختلف بدقيقة أو دقيقتين عن مسجدك.</span>
+  <span data-i18n="hijriNote">التاريخ الهجري حسب تقويم أم القرى وقد يختلف يومًا عن رؤية الهلال محليًا.</span>
+  <span id="methodLine"></span></p>
+  <nav class="cities" aria-label="مدن أخرى">
+    <h2>مواقيت الصلاة في مدن أخرى</h2>
+    <h3>مصر</h3>
+    <ul>
+      <li><a href="/mawaqit/cairo/">القاهرة</a></li>
+      <li><a href="/mawaqit/alexandria/">الإسكندرية</a></li>
+      <li><a href="/mawaqit/ismailia/">الإسماعيلية</a></li>
+      <li><a href="/mawaqit/mansoura/">المنصورة</a></li>
+      <li><a href="/mawaqit/tanta/">طنطا</a></li>
+      <li><a href="/mawaqit/port-said/">بورسعيد</a></li>
+      <li><a href="/mawaqit/suez/">السويس</a></li>
+      <li><a href="/mawaqit/luxor/">الأقصر</a></li>
+      <li><a href="/mawaqit/aswan/">أسوان</a></li>
+      <li><a href="/mawaqit/asyut/">أسيوط</a></li>
+      <li><a href="/mawaqit/minya/">المنيا</a></li>
+      <li><a href="/mawaqit/sohag/">سوهاج</a></li>
+      <li><a href="/mawaqit/fayoum/">الفيوم</a></li>
+      <li><a href="/mawaqit/zagazig/">الزقازيق</a></li>
+      <li><a href="/mawaqit/damietta/">دمياط</a></li>
+      <li><a href="/mawaqit/sharm-el-sheikh/">شرم الشيخ</a></li>
+      <li><a href="/mawaqit/hurghada/">الغردقة</a></li>
+    </ul>
+    <h3>دول عربية</h3>
+    <ul>
+      <li><a href="/mawaqit/makkah/">مكة المكرمة</a></li>
+      <li><a href="/mawaqit/madinah/">المدينة المنورة</a></li>
+      <li><a href="/mawaqit/riyadh/">الرياض</a></li>
+      <li><a href="/mawaqit/jeddah/">جدة</a></li>
+      <li><a href="/mawaqit/dubai/">دبي</a></li>
+      <li><a href="/mawaqit/doha/">الدوحة</a></li>
+      <li><a href="/mawaqit/kuwait-city/">مدينة الكويت</a></li>
+      <li><a href="/mawaqit/amman/">عمّان</a></li>
+      <li><a href="/mawaqit/beirut/">بيروت</a></li>
+      <li><a href="/mawaqit/casablanca/">الدار البيضاء</a></li>
+    </ul>
+    <h3>مدن عالمية</h3>
+    <ul>
+      <li><a href="/mawaqit/istanbul/">إسطنبول</a></li>
+      <li><a href="/mawaqit/london/">لندن</a></li>
+      <li><a href="/mawaqit/paris/">باريس</a></li>
+      <li><a href="/mawaqit/new-york/">نيويورك</a></li>
+      <li><a href="/mawaqit/toronto/">تورونتو</a></li>
+      <li><a href="/mawaqit/sydney/">سيدني</a></li>
+      <li><a href="/mawaqit/kuala-lumpur/">كوالالمبور</a></li>
+      <li><a href="/mawaqit/karachi/">كراتشي</a></li>
+    </ul>
+  </nav>
+</main>
+<footer class="site">
+  <span><a href="/mawaqit/">الرئيسية</a> · <a href="/mawaqit/sitemap.xml">خريطة الموقع</a></span>
+  <span>المواقيت من <a href="https://aladhan.com/prayer-times-api" rel="noopener" target="_blank">Aladhan API</a> · بدون إعلانات أو تتبع</span>
+</footer>
+</div>
+<script src="/mawaqit/app.js" defer></script>
+</body>
+</html>
